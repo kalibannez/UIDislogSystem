@@ -1,0 +1,40 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d7239dd33e0e449cf81710d9fe5b6185, type: 3}
+  m_Name: PieceCountConfig
+  m_EditorClassIdentifier: Assembly-CSharp::PieceCountConfig
+  PieceCount:
+  - Id: 0
+    Count: 32
+    Reward: 10
+    priceType: 0
+    PriceCount: 0
+  - Id: 1
+    Count: 64
+    Reward: 20
+    priceType: 1
+    PriceCount: 10
+  - Id: 2
+    Count: 128
+    Reward: 30
+    priceType: 2
+    PriceCount: 0
+  - Id: 3
+    Count: 256
+    Reward: 40
+    priceType: 1
+    PriceCount: 100
+  - Id: 4
+    Count: 512
+    Reward: 50
+    priceType: 1
+    PriceCount: 900
